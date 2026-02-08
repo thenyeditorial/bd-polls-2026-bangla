@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বাংলাদেশের উচ্চ-ঝুঁকিপূর্ণ নির্বাচন — একটি তথ্যভিত্তিক পূর্বাভাস</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Serif+Bengali:wght@300;400;500;600;700;900&family=Noto+Sans+Bengali:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #1a1a1a;
+  --paper: #faf8f5;
+  --cream: #f3efe8;
+  --accent-red: #d43d31;
+  --accent-blue: #1b6ca8;
+  --accent-green: #2a8c5a;
+  --accent-gold: #c4922e;
+  --accent-purple: #6b4c9a;
+  --muted: #8a8478;
+  --rule: #d4cfc6;
+  --bnp-color: #1b6ca8;
+  --jamaat-color: #2a8c5a;
+  --ncp-color: #c4922e;
+  --jp-color: #8a6daf;
+  --iab-color: #d4763a;
+  --other-color: #999;
+  --undecided-color: #c4bfb5;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+::selection { background: var(--accent-red); color: white; }
+
+body {
+  font-family: 'Noto Serif Bengali', serif;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* HEADER */
+.masthead {
+  text-align: center;
+  padding: 16px 20px;
+  border-bottom: 2px solid var(--ink);
+  position: relative;
+}
+.masthead::after {
+  content: '';
+  display: block;
+  height: 1px;
+  background: var(--ink);
+  margin-top: 3px;
+}
+.masthead-banner {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.masthead-label {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.masthead-title {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+/* HERO */
+.hero {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 60px 24px 40px;
+  text-align: center;
+}
+.hero-kicker {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: var(--accent-red);
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: clamp(30px, 5.5vw, 52px);
+  font-weight: 900;
+  line-height: 1.25;
+  margin-bottom: 24px;
+}
+.hero-deck {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #444;
+  max-width: 620px;
+  margin: 0 auto 30px;
+}
+.hero-meta {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  border-top: 1px solid var(--rule);
+  padding-top: 14px;
+  display: inline-block;
+}
+.hero-meta span { margin: 0 8px; }
+
+/* CONTENT SECTIONS */
+.article-body {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.article-body p {
+  margin-bottom: 22px;
+}
+.article-body p:first-of-type::first-letter {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: 60px;
+  float: left;
+  line-height: 0.85;
+  margin: 8px 10px 0 -4px;
+  font-weight: 900;
+  color: var(--accent-red);
+}
+
+/* SECTION HEADERS */
+.section-header {
+  max-width: 680px;
+  margin: 60px auto 30px;
+  padding: 0 24px;
+}
+.section-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-red);
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 8px;
+}
+.section-header h2 {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: clamp(24px, 4vw, 34px);
+  font-weight: 900;
+  line-height: 1.3;
+}
+.section-header .subhead {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 8px;
+}
+
+/* BIG NUMBER CALLOUTS */
+.big-number-row {
+  display: flex;
+  gap: 0;
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+.big-number-card {
+  flex: 1;
+  text-align: center;
+  padding: 36px 16px;
+  position: relative;
+  border-right: 1px solid var(--rule);
+}
+.big-number-card:last-child { border-right: none; }
+.big-number-value {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 64px);
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.big-number-label {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* WIDE VIZ CONTAINER */
+.viz-wide {
+  max-width: 960px;
+  margin: 50px auto;
+  padding: 0 24px;
+}
+.viz-wide .viz-title {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.viz-wide .viz-subtitle {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.viz-source {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+/* POLL TRACKER */
+.poll-tracker {
+  position: relative;
+  width: 100%;
+  height: 380px;
+}
+.poll-tracker svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* BAR CHART */
+.bar-chart {
+  width: 100%;
+}
+.bar-row {
+  display: grid;
+  grid-template-columns: 180px 1fr 60px;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.bar-label {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+}
+.bar-track {
+  height: 32px;
+  background: var(--cream);
+  border-radius: 2px;
+  position: relative;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0;
+}
+.bar-fill.animate {
+  transition: width 2s cubic-bezier(0.16, 0.85, 0.45, 1);
+}
+.bar-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  opacity: 0;
+  transition: opacity 0.5s ease 1.8s;
+}
+.bar-value.show {
+  opacity: 1;
+}
+
+/* SCENARIO CARDS */
+.scenario-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 0 24px;
+}
+.scenario-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid var(--rule);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+.scenario-card:hover { transform: translateY(-2px); }
+.scenario-prob {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+.scenario-name {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.scenario-desc {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #555;
+}
+.scenario-seats {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+}
+.scenario-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  transition: width 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  width: 0;
+}
+
+/* DATA TABLE */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+}
+.data-table th {
+  text-align: left;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--muted);
+  padding: 10px 12px;
+  border-bottom: 2px solid var(--ink);
+}
+.data-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.data-table tr:hover { background: var(--cream); }
+.data-table .mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+}
+.data-table .highlight {
+  font-weight: 700;
+  color: var(--accent-red);
+}
+
+/* PULL QUOTE */
+.pull-quote {
+  max-width: 680px;
+  margin: 50px auto;
+  padding: 0 24px 0 60px;
+  position: relative;
+}
+.pull-quote::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent-red);
+}
+.pull-quote blockquote {
+  font-family: 'Noto Serif Bengali', serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.55;
+  color: #333;
+}
+.pull-quote cite {
+  display: block;
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-style: normal;
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* ANNOTATION */
+.annotation {
+  background: var(--cream);
+  border-left: 3px solid var(--accent-gold);
+  padding: 20px 24px;
+  max-width: 680px;
+  margin: 36px auto;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.annotation strong {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent-gold);
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* WAFFLE CHART */
+.waffle-grid {
+  display: grid;
+  grid-template-columns: repeat(30, 1fr);
+  gap: 2px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+.waffle-cell {
+  aspect-ratio: 1;
+  border-radius: 1px;
+  transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  opacity: 0;
+}
+
+/* HEMICYCLE LEGEND */
+.hemicycle-legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+}
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* SEAT PROJECTION */
+.seat-range {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 12px;
+}
+.seat-range-label {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  width: 140px;
+  flex-shrink: 0;
+}
+.seat-range-track {
+  flex: 1;
+  height: 20px;
+  background: var(--cream);
+  position: relative;
+  border-radius: 2px;
+}
+.seat-range-bar {
+  position: absolute;
+  height: 100%;
+  border-radius: 2px;
+  opacity: 0.35;
+  transition: all 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.seat-range-center {
+  position: absolute;
+  height: 100%;
+  width: 4px;
+  border-radius: 2px;
+  transform: translateX(-50%);
+  transition: all 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.seat-range-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 600;
+  width: 80px;
+  text-align: right;
+  flex-shrink: 0;
+}
+.majority-line {
+  position: absolute;
+  left: 50.17%;
+  top: -8px;
+  bottom: -8px;
+  width: 2px;
+  background: var(--accent-red);
+  z-index: 2;
+}
+.majority-label {
+  position: absolute;
+  top: -26px;
+  left: 50.17%;
+  transform: translateX(-50%);
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--accent-red);
+  white-space: nowrap;
+}
+
+/* FOOTER */
+.article-footer {
+  max-width: 680px;
+  margin: 80px auto 0;
+  padding: 30px 24px 80px;
+  border-top: 2px solid var(--ink);
+}
+.article-footer::before {
+  content: '';
+  display: block;
+  height: 1px;
+  background: var(--ink);
+  margin-bottom: 30px;
+  margin-top: 3px;
+}
+.footer-label {
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.footer-text {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #666;
+}
+
+/* SCROLL ANIMATIONS */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* PROGRESS BAR */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--accent-red);
+  z-index: 100;
+  transition: width 0.1s linear;
+  width: 0%;
+}
+
+/* Inline emphasis */
+.red { color: var(--accent-red); font-weight: 600; }
+.blue { color: var(--bnp-color); font-weight: 600; }
+.green { color: var(--jamaat-color); font-weight: 600; }
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .big-number-row { flex-direction: column; }
+  .big-number-card { border-right: none; border-bottom: 1px solid var(--rule); padding: 24px 16px; }
+  .big-number-card:last-child { border-bottom: none; }
+  .bar-label { font-size: 11px; }
+  .bar-row { grid-template-columns: 120px 1fr 52px; gap: 8px; }
+  .scenario-grid { grid-template-columns: 1fr; }
+  .waffle-grid { grid-template-columns: repeat(20, 1fr); }
+  .poll-tracker { height: 300px; }
+}
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<header class="masthead">
+  <div class="masthead-banner">The New York Editorial</div>
+  <div class="masthead-label">তথ্য ও বিশ্লেষণ</div>
+  <div class="masthead-title">৭ ফেব্রুয়ারি, ২০২৬</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-kicker">বাংলাদেশ নির্বাচনী পূর্বাভাস</div>
+  <h1>১২ কোটি ৮০ লাখ ভোটার। দুই জোট। একটি ঐতিহাসিক রায়।</h1>
+  <p class="hero-deck">বাংলাদেশের গত কয়েক দশকের সবচেয়ে গুরুত্বপূর্ণ নির্বাচনের পাঁচ দিন আগে, আমরা প্রতিটি প্রধান জরিপ বিশ্লেষণ করে ১২ ফেব্রুয়ারিতে কী ঘটতে পারে তার একটি তথ্যভিত্তিক পূর্বাভাস তৈরি করেছি।</p>
+  <div class="hero-meta">
+    সংখ্যা বিশ্লেষণ ডেস্ক<span>·</span>৭ ফেব্রুয়ারি, ২০২৬<span>·</span>১২ মিনিটে পড়া যাবে
+  </div>
+</section>
+
+<!-- BIG NUMBERS -->
+<div class="big-number-row fade-in">
+  <div class="big-number-card">
+    <div class="big-number-value" style="color: var(--bnp-color)">১৮৫</div>
+    <div class="big-number-label">বিএনপির প্রত্যাশিত আসন</div>
+  </div>
+  <div class="big-number-card">
+    <div class="big-number-value" style="color: var(--jamaat-color)">৮০</div>
+    <div class="big-number-label">জামায়াতের প্রত্যাশিত আসন</div>
+  </div>
+  <div class="big-number-card">
+    <div class="big-number-value" style="color: var(--accent-red)">৭০%</div>
+    <div class="big-number-label">বিএনপি সংখ্যাগরিষ্ঠতার সম্ভাবনা</div>
+  </div>
+</div>
+
+<!-- INTRO -->
+<div class="article-body fade-in">
+  <p>বাংলাদেশ ১২ ফেব্রুয়ারি ভোটে যাচ্ছে — ২০০৮ সালের পর প্রথম প্রকৃত প্রতিদ্বন্দ্বিতামূলক নির্বাচন — এবং সর্বপ্রথম যেখানে আওয়ামী লীগ ব্যালটে নেই। ২০২৪ সালের আগস্টে ছাত্র-নেতৃত্বাধীন গণঅভ্যুত্থান যে শেখ হাসিনাকে ক্ষমতা থেকে উৎখাত করেছিল, তা শুধু সরকার পরিবর্তন করেনি। এটি সম্পূর্ণ রাজনৈতিক মানচিত্র পুনর্গঠন করেছে। আন্তর্জাতিক রিপাবলিকান ইনস্টিটিউট (IRI) থেকে শুরু করে ইনোভিশন কনসাল্টিংয়ের যুগান্তকারী প্যানেল সমীক্ষা পর্যন্ত সাতটি প্রধান জাতীয় জরিপ সমন্বিত বিশ্লেষণের পর, আমাদের পূর্বাভাস হচ্ছে যে বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) ৩০০ আসনের জাতীয় সংসদে সংখ্যাগরিষ্ঠতা অর্জন করবে। তবে ব্যবধান অনেকের ধারণার চেয়ে কম এবং অনেক বেশি অনিশ্চিত।</p>
+  <p>নিচে তথ্যের একটি গভীর পর্যালোচনা রয়েছে: জরিপগুলো কী বলছে, কী লুকিয়ে রাখছে, এবং কেন বাংলাদেশের সর্বোচ্চ ভোটপ্রাপ্ত প্রার্থী জয়ী (FPTP) ব্যবস্থা সামান্য ভোটের ব্যবধানকেও বিশাল আসন-ব্যবধানে পরিণত করবে।</p>
+</div>
+
+<!-- SECTION 1: POLL TRACKER -->
+<div class="section-header fade-in">
+  <span class="section-number">০১</span>
+  <h2>জরিপসমূহ: একটি গতিশীল চিত্র</h2>
+  <div class="subhead">সাতটি জরিপ, একটি প্রবণতা — কিন্তু শেষে একটি গুরুত্বপূর্ণ বিচ্যুতি</div>
+</div>
+
+<div class="viz-wide fade-in">
+  <div class="viz-title">জরিপ প্রবণতা: বিএনপি বনাম জামায়াত</div>
+  <div class="viz-subtitle">সিদ্ধান্ত নেওয়া ভোটারদের মধ্যে ভোটদান ইচ্ছা, সেপ্টেম্বর ২০২৪ – জানুয়ারি ২০২৬</div>
+  <div class="poll-tracker" id="pollTracker"></div>
+  <div class="viz-source">সূত্র: ইনোভিশন কনসাল্টিং (তরঙ্গ ১–৪), IRI সেন্টার ফর ইনসাইটস, প্রজেকশন বিডি/ন্যারেটিভ/IILD, CRF/BEPOS</div>
+</div>
+
+<div class="article-body fade-in">
+  <p>জরিপগুলো যে গল্প বলে তা দিকনির্দেশনায় সামঞ্জস্যপূর্ণ কিন্তু মাত্রায় ভিন্ন। হাসিনা সরকারের পতনের পর পরিচালিত প্রতিটি জরিপে বিএনপি জামায়াতের চেয়ে এগিয়ে। কিন্তু ব্যবধান ব্যাপকভাবে পরিবর্তিত হয় — ন্যারেটিভ/IILD জরিপে মাত্র <span class="red">১.১ শতাংশ পয়েন্ট</span> থেকে ইনোভিশনের সর্বশেষ প্যানেল সমীক্ষায় <span class="red">২১.৮ পয়েন্ট</span> পর্যন্ত।</p>
+  <p>এই বিচ্যুতি এলোমেলো নয়। এটি মৌলিকভাবে ভিন্ন পদ্ধতির প্রতিফলন। ন্যারেটিভ কনসোর্টিয়ামের ক্রস-সেকশনাল জরিপ, ২৯৫টি আসন জুড়ে ২২,১৭৪ জন উত্তরদাতাকে কভার করে, একটি মুহূর্তের ছবি ধরে। ইনোভিশনের প্যানেল আগের তরঙ্গে সাক্ষাৎকার নেওয়া <em>একই</em> ৫,১৪৭ জন উত্তরদাতার সাথে পুনরায় যোগাযোগ করে — এটিই একমাত্র যন্ত্র যা সময়ের সাথে প্রকৃত পছন্দের <em>পরিবর্তন</em> পরিমাপ করে।</p>
+</div>
+
+<div class="annotation fade-in">
+  <strong>বিশ্লেষকের নোট</strong>
+  ইনোভিশনের প্যানেল সমীক্ষা বিশেষ গুরুত্ব পাওয়ার যোগ্য। এর অনুসন্ধান যে ৭৫% উত্তরদাতা এখন সিদ্ধান্ত নিয়েছেন — জরিপ শুরুর পর থেকে সর্বোচ্চ — এবং সিদ্ধান্ত নেওয়াদের ৮৮% তাদের পছন্দ প্রকাশ করেছেন, বিএনপির দিকে দেরিতে সংহতকরণের ইঙ্গিত দেয়। তবে, ৬৭% ক্ষয়ের হার (প্রধানত মহিলা উত্তরদাতাদের কাছে পৌঁছাতে ব্যর্থতার কারণে) প্রকৃত অনিশ্চয়তা তৈরি করে।
+</div>
+
+<!-- SECTION 2: AL VOTER MIGRATION -->
+<div class="section-header fade-in">
+  <span class="section-number">০২</span>
+  <h2>আওয়ামী লীগের মহা-প্রবাসন</h2>
+  <div class="subhead">হাসিনার ৪৮% প্রাক্তন ভোটার বিএনপিতে স্থানান্তরিত হচ্ছে — এবং প্রতিটি আসন পুনর্গঠিত হচ্ছে</div>
+</div>
+
+<div class="viz-wide fade-in">
+  <div class="viz-title">আওয়ামী লীগের প্রাক্তন ভোটাররা কোথায় যাচ্ছেন</div>
+  <div class="viz-subtitle">পূর্বে আওয়ামী লীগে ভোট দেওয়া উত্তরদাতাদের স্ব-প্রকাশিত ভোটদান ইচ্ছা</div>
+  <div class="bar-chart" id="alMigration" style="max-width:700px; margin: 0 auto;">
+    <div class="bar-row">
+      <div class="bar-label" style="color:var(--bnp-color)">বিএনপি</div>
+      <div class="bar-track"><div class="bar-fill" data-width="48.2" style="background:var(--bnp-color)"></div></div>
+      <div class="bar-value" style="color:var(--bnp-color)">৪৮.২%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label" style="color:var(--jamaat-color)">জামায়াতে ইসলামী</div>
+      <div class="bar-track"><div class="bar-fill" data-width="29.9" style="background:var(--jamaat-color)"></div></div>
+      <div class="bar-value" style="color:var(--jamaat-color)">২৯.৯%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label" style="color:var(--ncp-color)">জাতীয় নাগরিক পার্টি</div>
+      <div class="bar-track"><div class="bar-fill" data-width="6.5" style="background:var(--ncp-color)"></div></div>
+      <div class="bar-value" style="color:var(--ncp-color)">৬.৫%</div>
+    </div>
+    <div class="bar-row">
+      <div class="bar-label" style="color:var(--other-color)">অন্যান্য / অনিশ্চিত</div>
+      <div class="bar-track"><div class="bar-fill" data-width="15.4" style="background:var(--other-color)"></div></div>
+      <div class="bar-value" style="color:var(--other-color)">১৫.৪%</div>
+    </div>
+  </div>
+  <div class="viz-source" style="max-width:700px; margin: 12px auto 0;">সূত্র: CRF / বাংলাদেশ নির্বাচন ও জনমত সমীক্ষা, নভেম্বর ২০২৫ – জানুয়ারি ২০২৬ (n=১১,০৩৮)</div>
+</div>
+
+<div class="article-body fade-in">
+  <p>নির্বাচনের সবচেয়ে গুরুত্বপূর্ণ তথ্য এটি। আওয়ামী লীগ নিয়মিতভাবে জাতীয় ভোটের ৩৫-৪৮% পেত। তাদের নিষিদ্ধকরণের অর্থ প্রায় ৪ কোটি ভোটারকে নতুন ঠিকানা খুঁজতে হবে। CRF/BEPOS জরিপে দেখা গেছে তাদের প্রায় অর্ধেক বিএনপিতে স্থানান্তরিত হচ্ছে — রাজনৈতিক পুঁজির একটি বিশাল, কাঠামোগত স্থানান্তর যা একাই বিএনপিকে সরকার গঠনের সংখ্যাগরিষ্ঠতা দিতে পারে।</p>
+  <p>কিন্তু জামায়াত দ্বিতীয় সুবিধাভোগী। প্রাক্তন আওয়ামী লীগ ভোটারদের প্রায় ৩০% বলছেন তারা এমন একটি ইসলামপন্থী দলকে ভোট দেবেন যেটি হাসিনার আমলে নিষিদ্ধ ছিল, যার শীর্ষ নেতাদের ফাঁসি দেওয়া হয়েছিল, যার সদস্যদের গুম করা হয়েছিল। ব্রিটিশ সাংবাদিক ডেভিড বার্গম্যান দুটি ব্যাখ্যা দিয়েছেন: স্থানীয় পর্যায়ে আওয়ামী লীগ সমর্থকদের প্রতি বিএনপির শাস্তিমূলক আচরণ জামায়াতকে "দুটি মন্দের মধ্যে কম মন্দ" বানিয়েছে — এবং কিছু আওয়ামী লীগ ভোটার জামায়াতকে বেছে নিচ্ছেন হাসিনার দাবির "প্রমাণ" হিসেবে যে তিনিই বাংলাদেশকে ধর্মীয় রাষ্ট্র হওয়া থেকে রক্ষা করছিলেন।</p>
+</div>
+
+<!-- SECTION 3: FPTP -->
+<div class="section-header fade-in">
+  <span class="section-number">০৩</span>
+  <h2>FPTP পরিবর্ধক</h2>
+  <div class="subhead">কেন ভোটে ৫ পয়েন্ট এগিয়ে থাকা সংসদে ১৩০ আসন এগিয়ে যাওয়ার সমান হতে পারে</div>
+</div>
+
+<div class="article-body fade-in">
+  <p>বাংলাদেশের সর্বোচ্চ ভোটপ্রাপ্ত প্রার্থী জয়ী (FPTP) নির্বাচনী ব্যবস্থা গণতান্ত্রিক বিশ্বের সবচেয়ে অসমানুপাতিক ব্যবস্থাগুলোর একটি। ৩০০টি একক-সদস্য আসনে, সর্বোচ্চ ভোটপ্রাপ্ত প্রার্থী জয়ী হন — ব্যবধান যাই হোক। এই ব্যবস্থা নিষ্ঠুরভাবে দ্বিতীয় দলকে শাস্তি দেয় এবং ভৌগোলিক বিস্তারকে পুরস্কৃত করে।</p>
+</div>
+
+<div class="viz-wide fade-in">
+  <div class="viz-title">বাংলাদেশে FPTP-এর ঐতিহাসিক বিকৃতি</div>
+  <div class="viz-subtitle">কীভাবে সামান্য ভোট-শেয়ার ব্যবধান বিশাল আসন ব্যবধানে পরিণত হয়েছে</div>
+  <div style="overflow-x: auto;">
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>নির্বাচন</th>
+          <th>বিএনপি ভোট</th>
+          <th>বিএনপি আসন</th>
+          <th>আলীগ ভোট</th>
+          <th>আলীগ আসন</th>
+          <th>ব্যবধান (ভোট)</th>
+          <th class="highlight">ব্যবধান (আসন)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="mono">১৯৯১</td>
+          <td class="mono">৩০.৮%</td>
+          <td class="mono" style="color:var(--bnp-color); font-weight:700">১৪০</td>
+          <td class="mono">৩০.১%</td>
+          <td class="mono">৮৮</td>
+          <td class="mono">+০.৭ পয়েন্ট</td>
+          <td class="mono highlight">+৫২ আসন</td>
+        </tr>
+        <tr>
+          <td class="mono">২০০১</td>
+          <td class="mono">৪০.৯%</td>
+          <td class="mono" style="color:var(--bnp-color); font-weight:700">১৯৩</td>
+          <td class="mono">৪০.০%</td>
+          <td class="mono">৬২</td>
+          <td class="mono">+০.৯ পয়েন্ট</td>
+          <td class="mono highlight">+১৩১ আসন</td>
+        </tr>
+        <tr>
+          <td class="mono">২০০৮</td>
+          <td class="mono">৩৩.২%</td>
+          <td class="mono">৩০</td>
+          <td class="mono">৪৯.০%</td>
+          <td class="mono" style="color:var(--jamaat-color); font-weight:700">২৩০</td>
+          <td class="mono">−১৫.৮ পয়েন্ট</td>
+          <td class="mono highlight">−২০০ আসন</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="viz-source">সূত্র: বাংলাদেশ নির্বাচন কমিশনের ঐতিহাসিক রেকর্ড</div>
+</div>
+
+<div class="pull-quote fade-in">
+  <blockquote>"২০০১ সালে জনপ্রিয় ভোটে ০.৯ শতাংশ পয়েন্টের ব্যবধান সংসদে ১৩১ আসনের ব্যবধানে পরিণত হয়েছিল। এই ব্যবস্থা শুধু সুবিধা বাড়ায় না — এটি ধসে জয় তৈরি করে।"</blockquote>
+  <cite>— বাংলাদেশে FPTP ফলাফলের পরিসংখ্যান বিশ্লেষণ, ১৯৯১–২০০৮</cite>
+</div>
+
+<div class="article-body fade-in">
+  <p>২০২৬ সালের জন্য এর তাৎপর্য কঠোর। জামায়াত যদি জাতীয়ভাবে বিএনপির ৩-৫ পয়েন্টের মধ্যেও থাকে — যেমন ন্যারেটিভ জরিপ ইঙ্গিত করে — FPTP সম্ভবত সেটাকে ৬০-১০০ আসনের ঘাটতিতে রূপান্তরিত করবে। জামায়াতের ভোট উত্তর-পশ্চিম এবং দক্ষিণ-পশ্চিমে কেন্দ্রীভূত, যেখানে দলটি শক্তিশালী ঘাঁটিতে বড় ব্যবধানে জেতে। বিএনপির সমর্থন আরও সমানভাবে বিতরিত — ঠিক যে ধরনটি FPTP পুরস্কৃত করে।</p>
+  <p>জামায়াত <em>কখনও</em> ১৮টির বেশি সংসদীয় আসন জেতেনি। তাদের ঐতিহাসিক ভোট-শেয়ার কখনও ১২% ছাড়ায়নি। জরিপগুলো যে ইঙ্গিত দিচ্ছে তারা এখন ২৯-৩৪%-এ রয়েছে, তা ঐতিহাসিক মাত্রার একটি দাবিকৃত পরিবর্তন। হয় বাংলাদেশ সত্যিকারের রাজনৈতিক ভূমিকম্পের মধ্য দিয়ে যাচ্ছে — অথবা কিছু জরিপ জামায়াতের সমর্থনকে অতিরিক্ত দেখাচ্ছে।</p>
+</div>
+
+<!-- SECTION 4: VARIABLES -->
+<div class="section-header fade-in">
+  <span class="section-number">০৪</span>
+  <h2>তিনটি চলক যা ১২ ফেব্রুয়ারির ভাগ্য নির্ধারণ করবে</h2>
+</div>
+
+<div class="article-body fade-in">
+  <p><strong style="font-family:'Noto Sans Bengali',sans-serif; font-size:15px;">চলক ১: বিদ্রোহী প্রার্থী।</strong> বিএনপির সবচেয়ে বড় দুর্বলতা নিজেরাই। ৯২ জন দলীয় নেতা — যাদের অনেকেই প্রাক্তন সাংসদ বা জেলা পর্যায়ের সিনিয়র কর্মকর্তা যারা মনোনয়ন পাননি — ৭৯টি আসনে স্বতন্ত্র "বিদ্রোহী" প্রার্থী হিসেবে প্রতিদ্বন্দ্বিতা করছেন। কমপক্ষে ৪৬টি আসনে এই বিদ্রোহীদের শক্তিশালী স্থানীয় ভোট ব্যাংক আছে। গণিত সহজ: দ্বি-পাক্ষিক বিএনপি বনাম জামায়াত প্রতিদ্বন্দ্বিতায়, বিএনপি সহজেই জেতে। ত্রি-পাক্ষিক প্রতিদ্বন্দ্বিতায় বিএনপি বিদ্রোহী ভোট ভাগ করলে, জামায়াত ৩৫% ভোটে জিততে পারে। আমাদের মডেল অনুমান করে এটি বিএনপির ১৫-৩০ আসনের ক্ষতি করবে।</p>
+  <p><strong style="font-family:'Noto Sans Bengali',sans-serif; font-size:15px;">চলক ২: তরুণ ভোটারদের অংশগ্রহণ।</strong> জামায়াতের ছাত্র শাখা চারটি প্রধান বিশ্ববিদ্যালয়ের ছাত্র সংসদ নির্বাচনে বিজয়ী হয়েছে। প্রথমবারের ভোটারদের মধ্যে ৩৭.৪% জামায়াত পছন্দ করে। জেনারেশন জি মোট ভোটারের ৪৪% — ৫ কোটি ৬০ লাখ ভোটার। তরুণ ভোটারদের অংশগ্রহণ জাতীয় গড়ের চেয়ে ১০-১৫ পয়েন্ট বেশি হলে, জামায়াতের আসন সংখ্যা উল্লেখযোগ্যভাবে বাড়বে। তারা ঘরে থাকলে, তা ধসে পড়বে।</p>
+  <p><strong style="font-family:'Noto Sans Bengali',sans-serif; font-size:15px;">চলক ৩: অনিশ্চিত ভোটার।</strong> প্রতিটি জরিপ জুড়ে, ১৫-৩৫% উত্তরদাতা অনিশ্চিত বা তাদের পছন্দ প্রকাশ করতে অস্বীকার করেন। ন্যারেটিভ জরিপে ১৭% অনিশ্চিত রয়ে গেছে — এবং তাদের মধ্যে ৩০% বলেছেন তারা কোনো রাজনৈতিক দলকে বিশ্বাস করেন না। এটিই অনিশ্চয়তার সবচেয়ে বড় ব্লক। তারা সমানভাবে ভাগ হলে, বিএনপির অগ্রগামিতা টিকে থাকবে। তারা ২:১ অনুপাতে জামায়াতের দিকে ঝুঁকলে, প্রতিদ্বন্দ্বিতা নাটকীয়ভাবে কমে আসবে।</p>
+</div>
+
+<!-- SECTION 5: SEAT PROJECTION -->
+<div class="section-header fade-in">
+  <span class="section-number">০৫</span>
+  <h2>আমাদের আসন প্রক্ষেপণ</h2>
+  <div class="subhead">প্রতিটি জোটের জন্য কেন্দ্রীয় অনুমান ও আস্থা পরিসীমা</div>
+</div>
+
+<div class="viz-wide fade-in">
+  <div class="viz-title">প্রত্যাশিত আসন পরিসীমা — ৩০০ আসন</div>
+  <div class="viz-subtitle">কেন্দ্রীয় অনুমান (বিন্দু) নিম্ন-উচ্চ পরিসীমা (বার) সহ। ড্যাশড লাইন = সংখ্যাগরিষ্ঠতার জন্য ১৫১ আসন।</div>
+  <div id="seatProjection" style="position:relative; padding-top: 36px; margin-bottom: 20px;">
+    <div class="majority-label">১৫১ — সংখ্যাগরিষ্ঠতা</div>
+    <div class="majority-line"></div>
+
+    <div class="seat-range">
+      <div class="seat-range-label" style="color:var(--bnp-color)">বিএনপি + জোট</div>
+      <div class="seat-range-track">
+        <div class="seat-range-bar" data-left="51.7" data-width="20" style="background:var(--bnp-color)"></div>
+        <div class="seat-range-center" data-left="61.7" style="background:var(--bnp-color)"></div>
+      </div>
+      <div class="seat-range-value" style="color:var(--bnp-color)">১৫৫ – ২১৫</div>
+    </div>
+
+    <div class="seat-range">
+      <div class="seat-range-label" style="color:var(--jamaat-color)">জামায়াত + NCP</div>
+      <div class="seat-range-track">
+        <div class="seat-range-bar" data-left="18.3" data-width="18.3" style="background:var(--jamaat-color)"></div>
+        <div class="seat-range-center" data-left="26.7" style="background:var(--jamaat-color)"></div>
+      </div>
+      <div class="seat-range-value" style="color:var(--jamaat-color)">৫৫ – ১১০</div>
+    </div>
+
+    <div class="seat-range">
+      <div class="seat-range-label" style="color:var(--jp-color)">জাতীয় পার্টি</div>
+      <div class="seat-range-track">
+        <div class="seat-range-bar" data-left="1.7" data-width="4.3" style="background:var(--jp-color)"></div>
+        <div class="seat-range-center" data-left="3.3" style="background:var(--jp-color)"></div>
+      </div>
+      <div class="seat-range-value" style="color:var(--jp-color)">৫ – ১৮</div>
+    </div>
+
+    <div class="seat-range">
+      <div class="seat-range-label" style="color:var(--iab-color)">ইসলামী আন্দোলন</div>
+      <div class="seat-range-track">
+        <div class="seat-range-bar" data-left="0.7" data-width="2.7" style="background:var(--iab-color)"></div>
+        <div class="seat-range-center" data-left="1.7" style="background:var(--iab-color)"></div>
+      </div>
+      <div class="seat-range-value" style="color:var(--iab-color)">২ – ১০</div>
+    </div>
+
+    <div class="seat-range">
+      <div class="seat-range-label" style="color:var(--other-color)">অন্যান্য / স্বতন্ত্র</div>
+      <div class="seat-range-track">
+        <div class="seat-range-bar" data-left="3.3" data-width="8.3" style="background:var(--other-color)"></div>
+        <div class="seat-range-center" data-left="6.7" style="background:var(--other-color)"></div>
+      </div>
+      <div class="seat-range-value" style="color:var(--other-color)">১০ – ৩৫</div>
+    </div>
+  </div>
+  <div class="viz-source">জরিপের ওজনযুক্ত গড়, FPTP রূপান্তর মডেল এবং বিদ্রোহী প্রার্থী ও ভোটার উপস্থিতির জন্য কাঠামোগত সমন্বয়ের ভিত্তিতে প্রক্ষেপণ।</div>
+</div>
+
+<!-- WAFFLE -->
+<div class="viz-wide fade-in">
+  <div class="viz-title">প্রত্যাশিত সংসদ — কেন্দ্রীয় অনুমান</div>
+  <div class="viz-subtitle">প্রতিটি বর্গ = ৩০০ এর মধ্যে ১টি আসন</div>
+  <div class="waffle-grid" id="waffleChart"></div>
+  <div class="hemicycle-legend" style="margin-top: 20px;">
+    <div class="legend-item"><div class="legend-dot" style="background:var(--bnp-color)"></div>বিএনপি + জোট (১৮৫)</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--jamaat-color)"></div>জামায়াত + NCP (৮০)</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--jp-color)"></div>জাতীয় পার্টি (১০)</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--iab-color)"></div>ইসলামী আন্দোলন (৫)</div>
+    <div class="legend-item"><div class="legend-dot" style="background:var(--other-color)"></div>অন্যান্য / স্বতন্ত্র (২০)</div>
+  </div>
+</div>
+
+<!-- SCENARIOS -->
+<div class="section-header fade-in">
+  <span class="section-number">০৬</span>
+  <h2>চারটি সম্ভাব্য পরিস্থিতি</h2>
+  <div class="subhead">প্রতিটির নিজস্ব সম্ভাব্যতা, আসন পরিসীমা এবং রাজনৈতিক প্রভাব</div>
+</div>
+
+<div class="scenario-grid fade-in" id="scenarioGrid">
+  <div class="scenario-card">
+    <div class="scenario-prob" style="color:var(--bnp-color)">৫০%</div>
+    <div class="scenario-name" style="color:var(--bnp-color)">বিএনপির স্বাচ্ছন্দ্য সংখ্যাগরিষ্ঠতা</div>
+    <div class="scenario-desc">তারেক রহমান শক্তিশালী ম্যান্ডেট নিয়ে প্রধানমন্ত্রী হন। ইনোভিশনের প্যানেল ডেটা সঠিক প্রমাণিত হয়। ভোটার উপস্থিতি ৭০% ছাড়িয়ে যায়। খালেদা জিয়ার মৃত্যুর পর বিএনপির আবেগময় বিবরণ অনিশ্চিত ভোটারদের আকর্ষণ করে।</div>
+    <div class="scenario-seats">বিএনপি: ১৮৫–২১৫ &nbsp;|&nbsp; জামায়াত: ৫৫–৮০</div>
+    <div class="scenario-bar" data-width="50" style="background:var(--bnp-color)"></div>
+  </div>
+  <div class="scenario-card">
+    <div class="scenario-prob" style="color:var(--accent-gold)">২০%</div>
+    <div class="scenario-name" style="color:var(--accent-gold)">বিএনপির সংকীর্ণ সংখ্যাগরিষ্ঠতা</div>
+    <div class="scenario-desc">বিদ্রোহী প্রার্থী এবং জামায়াতের মাঠ পর্যায়ের কৌশল ৩০-৪০টি আসনে বিএনপির ব্যবধান কমায়। বিএনপি সরকার গঠন করে কিন্তু সরু ব্যবধানে, সম্ভবত জোট সঙ্গী প্রয়োজন হয়।</div>
+    <div class="scenario-seats">বিএনপি: ১৫৫–১৮৫ &nbsp;|&nbsp; জামায়াত: ৮০–১০০</div>
+    <div class="scenario-bar" data-width="20" style="background:var(--accent-gold)"></div>
+  </div>
+  <div class="scenario-card">
+    <div class="scenario-prob" style="color:var(--accent-purple)">২০%</div>
+    <div class="scenario-name" style="color:var(--accent-purple)">ঝুলন্ত সংসদ</div>
+    <div class="scenario-desc">ন্যারেটিভ/IILD জরিপ সঠিক। বিএনপি বিদ্রোহীরা সর্বোচ্চ ক্ষতি করে। জামায়াতের তরুণ ভোটার জোয়ার বাস্তবায়িত হয়। কোনো জোট সংখ্যাগরিষ্ঠতা পায় না। জোট রাজনীতি শুরু হয়।</div>
+    <div class="scenario-seats">বিএনপি: ১৩০–১৫৫ &nbsp;|&nbsp; জামায়াত: ৯০–১১০</div>
+    <div class="scenario-bar" data-width="20" style="background:var(--accent-purple)"></div>
+  </div>
+  <div class="scenario-card">
+    <div class="scenario-prob" style="color:var(--jamaat-color)">১০%</div>
+    <div class="scenario-name" style="color:var(--jamaat-color)">জামায়াত-নেতৃত্বাধীন জোটের জয়</div>
+    <div class="scenario-desc">সবকিছু জামায়াতের পক্ষে যায়: তরুণ ভোটারদের ব্যাপক উপস্থিতি, বিদ্রোহীরা ৫০+ আসনে বিএনপিকে মারাত্মকভাবে বিভক্ত করে, প্রাক্তন আলীগ ভোটাররা ঘরে থাকে। ঐতিহাসিকভাবে অভূতপূর্ব — কিন্তু ২০২৬ নজির-বিহীন একটি বছর।</div>
+    <div class="scenario-seats">বিএনপি: &lt;১৩০ &nbsp;|&nbsp; জামায়াত: ১৩০+</div>
+    <div class="scenario-bar" data-width="10" style="background:var(--jamaat-color)"></div>
+  </div>
+</div>
+
+<!-- SECTION 7: BOTTOM LINE -->
+<div class="section-header fade-in">
+  <span class="section-number">০৭</span>
+  <h2>চূড়ান্ত কথা</h2>
+</div>
+
+<div class="article-body fade-in">
+  <p>আমাদের কেন্দ্রীয় পূর্বাভাস হচ্ছে যে তারেক রহমানের নেতৃত্বে বিএনপি ১২ ফেব্রুয়ারির নির্বাচনে প্রায় ১৮৫ আসন নিয়ে জয়ী হবে এবং বাংলাদেশের পরবর্তী সরকার গঠন করবে। জামায়াতে ইসলামী তার সর্বকালের সেরা ফলাফল রেকর্ড করবে — সম্ভবত ৬০ থেকে ১০০ আসন — প্রধান বিরোধী শক্তি হিসেবে নিজেকে প্রতিষ্ঠিত করবে এবং একটি প্রজন্মের জন্য দেশের রাজনৈতিক মানচিত্র পুনর্লিখন করবে।</p>
+  <p>গভীরতম অনিশ্চয়তা <em>কে</em> জিতবে তা নিয়ে নয়, বরং <em>কত ব্যবধানে</em> জিতবে তা নিয়ে। ২১০+ আসনের একটি শক্তিশালী বিএনপি ম্যান্ডেট এবং ১৫৫ আসনের একটি ভঙ্গুর ম্যান্ডেটের মধ্যকার ব্যবধানই আসল বিশ্লেষণাত্মক যুদ্ধক্ষেত্র — এবং এটি নির্ধারিত হবে তিনটি বিষয়ে যা কোনো জরিপ সম্পূর্ণভাবে ধরতে পারে না: ১৭% অনিশ্চিত ভোটারদের আচরণ, ৯২ বিএনপি বিদ্রোহী প্রার্থীর প্রভাব, এবং জামায়াতের উদ্যমী তরুণ ভিত্তি আদৌ আসে কিনা।</p>
+  <p>বাংলাদেশের ১২ কোটি ৮০ লাখ ভোটার এমন একটি রায় দিতে যাচ্ছেন যা একটি প্রজন্মের জন্য দক্ষিণ এশিয়ার ভূরাজনীতি নির্ধারণ করবে। তথ্য বলছে বিএনপি। কিন্তু তথ্য এটাও বলছে: চমক পেতে প্রস্তুত থাকুন।</p>
+</div>
+
+<div class="pull-quote fade-in">
+  <blockquote>"বিএনপির জন্য জয়ের পথ সহজ হবে না, এবং দলটি জিতবে কিনা তাও এখনও নিশ্চিত নয়। শেষ মুহূর্তের উত্তেজনার জন্য প্রস্তুত থাকুন।"</blockquote>
+  <cite>— মো. রুবাইয়াত সরোয়ার, ইনোভিশন কনসাল্টিং, ঢাকা ট্রিবিউন, ৫ ফেব্রুয়ারি, ২০২৬</cite>
+</div>
+
+<!-- FOOTER -->
+<footer class="article-footer">
+  <div class="footer-label">পদ্ধতি ও সূত্রসমূহ</div>
+  <p class="footer-text">এই বিশ্লেষণে নিম্নলিখিত তথ্য সমন্বিত করা হয়েছে: ইন্টারন্যাশনাল রিপাবলিকান ইনস্টিটিউট (IRI) সেন্টার ফর ইনসাইটস জরিপ (সেপ্টেম্বর–অক্টোবর ২০২৫, ৬৩ জেলা); ইনোভিশন কনসাল্টিং প্যানেল জরিপ (সেপ্টেম্বর ২০২৪, ফেব্রুয়ারি ২০২৫, সেপ্টেম্বর ২০২৫, জানুয়ারি ২০২৬; n=৫,১৪৭–২০,০০০+); ব্র্যাক ইনস্টিটিউট অব গভর্ন্যান্স অ্যান্ড ডেভেলপমেন্ট (BIGD) জরিপ; প্রজেকশন বিডি / ন্যারেটিভ / IILD / জাগরণ ফাউন্ডেশন যৌথ জরিপ (নভেম্বর–ডিসেম্বর ২০২৫, n=২২,১৭৪, ২৯৫টি আসন জুড়ে); কমিউনিকেশন অ্যান্ড রিসার্চ ফাউন্ডেশন / BEPOS জরিপ (নভেম্বর ২০২৫–জানুয়ারি ২০২৬, n=১১,০৩৮, ১৮০টি আসন জুড়ে); প্রথম আলো / কীমেকার্স কনসাল্টিং জরিপ (অক্টোবর ২০২৫, n=১,৩৪২); এবং বাংলাদেশ ইয়ুথ লিডারশিপ সেন্টার (BYCL) তরুণ জরিপ (অক্টোবর–নভেম্বর ২০২৫)। আসন প্রক্ষেপণে ১৯৯১, ২০০১ এবং ২০০৮ নির্বাচনের ঐতিহাসিক FPTP রূপান্তর অনুপাতে পরিমাপিত একটি পরিবর্তিত ইউনিফর্ম-সুইং মডেল ব্যবহার করা হয়েছে, যা বিদ্রোহী-প্রার্থী ভোট বিভাজন, জোট আসন ছাড়, আঞ্চলিক বৈচিত্র্য এবং ভোটার উপস্থিতির পার্থক্যের জন্য সমন্বিত। সমস্ত জরিপ তথ্য ৭ ফেব্রুয়ারি, ২০২৬ পর্যন্ত প্রকাশ্যে প্রকাশিত তথ্য প্রতিফলিত করে।</p>
+</footer>
+
+<script>
+// PROGRESS BAR
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  document.getElementById('progressBar').style.width = pct + '%';
+});
+
+// SCROLL ANIMATIONS
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      // Trigger bar animations
+      if (e.target.querySelectorAll('.bar-fill').length) {
+        e.target.querySelectorAll('.bar-fill').forEach((bar, i) => {
+          setTimeout(() => {
+            bar.classList.add('animate');
+            bar.style.width = bar.dataset.width + '%';
+          }, i * 350);
+        });
+        e.target.querySelectorAll('.bar-value').forEach((val, i) => {
+          setTimeout(() => {
+            val.classList.add('show');
+          }, i * 350 + 600);
+        });
+      }
+      // Trigger scenario bars
+      if (e.target.querySelectorAll('.scenario-bar').length) {
+        e.target.querySelectorAll('.scenario-bar').forEach(bar => {
+          bar.style.width = bar.dataset.width + '%';
+        });
+      }
+      // Trigger seat ranges
+      if (e.target.querySelectorAll('.seat-range-bar').length) {
+        e.target.querySelectorAll('.seat-range-bar').forEach(bar => {
+          bar.style.left = bar.dataset.left + '%';
+          bar.style.width = bar.dataset.width + '%';
+        });
+        e.target.querySelectorAll('.seat-range-center').forEach(dot => {
+          dot.style.left = dot.dataset.left + '%';
+        });
+      }
+      // Trigger waffle
+      if (e.target.querySelector('.waffle-grid')) {
+        document.querySelectorAll('.waffle-cell').forEach((cell, i) => {
+          setTimeout(() => { cell.style.opacity = 1; }, i * 8);
+        });
+      }
+    }
+  });
+}, { threshold: 0.15 });
+
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+// POLL TRACKER CHART
+function drawPollTracker() {
+  const container = document.getElementById('pollTracker');
+  const w = container.clientWidth;
+  const h = container.clientHeight;
+  const pad = { top: 30, right: 100, bottom: 50, left: 50 };
+
+  const polls = [
+    { date: 'সেপ্টে \'২৪', bnp: 36, jamaat: 31, label: 'ইনোভিশন ১' },
+    { date: 'অক্টো \'২৪', bnp: 35, jamaat: 30, label: 'BIGD' },
+    { date: 'ফেব্রু \'২৫', bnp: 41, jamaat: 31, label: 'ইনোভিশন ২' },
+    { date: 'সেপ্টে \'২৫', bnp: 41, jamaat: 31, label: 'ইনোভিশন ৩' },
+    { date: 'অক্টো \'২৫', bnp: 33, jamaat: 29, label: 'IRI' },
+    { date: 'ডিসে \'২৫', bnp: 34.7, jamaat: 33.6, label: 'ন্যারেটিভ' },
+    { date: 'জানু \'২৬', bnp: 52.8, jamaat: 31, label: 'ইনোভিশন প্যানেল' },
+  ];
+
+  const xScale = (i) => pad.left + (i / (polls.length - 1)) * (w - pad.left - pad.right);
+  const yScale = (v) => pad.top + ((55 - v) / (55 - 20)) * (h - pad.top - pad.bottom);
+
+  let svg = `<svg viewBox="0 0 ${w} ${h}" xmlns="http://www.w3.org/2000/svg">`;
+
+  // Grid lines
+  for (let v = 25; v <= 55; v += 5) {
+    const y = yScale(v);
+    svg += `<line x1="${pad.left}" y1="${y}" x2="${w - pad.right}" y2="${y}" stroke="#e8e4dc" stroke-width="1"/>`;
+    svg += `<text x="${pad.left - 8}" y="${y + 4}" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#aaa">${v}%</text>`;
+  }
+
+  // X-axis labels
+  polls.forEach((p, i) => {
+    const x = xScale(i);
+    svg += `<text x="${x}" y="${h - 10}" text-anchor="middle" font-family="Noto Sans Bengali, sans-serif" font-size="10" fill="#999" font-weight="500">${p.date}</text>`;
+  });
+
+  // BNP line
+  let bnpPath = '';
+  polls.forEach((p, i) => {
+    const x = xScale(i);
+    const y = yScale(p.bnp);
+    bnpPath += (i === 0 ? 'M' : 'L') + `${x},${y} `;
+  });
+  svg += `<path d="${bnpPath.trim()}" fill="none" stroke="var(--bnp-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="stroke-dashoffset" from="2000" to="0" dur="2s" fill="freeze"/>
+    <animate attributeName="stroke-dasharray" values="2000;2000" dur="0s" fill="freeze"/>
+  </path>`;
+
+  // Jamaat line
+  let jPath = '';
+  polls.forEach((p, i) => {
+    const x = xScale(i);
+    const y = yScale(p.jamaat);
+    jPath += (i === 0 ? 'M' : 'L') + `${x},${y} `;
+  });
+  svg += `<path d="${jPath.trim()}" fill="none" stroke="var(--jamaat-color)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="stroke-dashoffset" from="2000" to="0" dur="2s" fill="freeze"/>
+    <animate attributeName="stroke-dasharray" values="2000;2000" dur="0s" fill="freeze"/>
+  </path>`;
+
+  // Dots & labels
+  polls.forEach((p, i) => {
+    const bx = xScale(i), by = yScale(p.bnp);
+    const jx = xScale(i), jy = yScale(p.jamaat);
+    svg += `<circle cx="${bx}" cy="${by}" r="4" fill="var(--bnp-color)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="${0.3 + i * 0.2}s" dur="0.3s" fill="freeze"/></circle>`;
+    svg += `<circle cx="${jx}" cy="${jy}" r="4" fill="var(--jamaat-color)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="${0.3 + i * 0.2}s" dur="0.3s" fill="freeze"/></circle>`;
+
+    // Value labels on last point
+    if (i === polls.length - 1) {
+      svg += `<text x="${bx + 10}" y="${by - 10}" font-family="Noto Sans Bengali, sans-serif" font-size="13" font-weight="700" fill="var(--bnp-color)">বিএনপি ${p.bnp}%</text>`;
+      svg += `<text x="${jx + 10}" y="${jy + 18}" font-family="Noto Sans Bengali, sans-serif" font-size="13" font-weight="700" fill="var(--jamaat-color)">জামায়াত ${p.jamaat}%</text>`;
+    }
+
+    // Poll label
+    if (i === polls.length - 1 || i === 4 || i === 5) {
+      const labelY = (i === polls.length - 1) ? by - 26 : by - 16;
+      svg += `<text x="${bx}" y="${labelY}" text-anchor="middle" font-family="Noto Sans Bengali, sans-serif" font-size="9" fill="#999">${p.label}</text>`;
+    }
+  });
+
+  // Annotation for divergence
+  const lastX = xScale(polls.length - 1);
+  const annotY = yScale(42);
+  svg += `<line x1="${lastX - 2}" y1="${yScale(52.8) + 6}" x2="${lastX - 2}" y2="${yScale(31) - 6}" stroke="var(--accent-red)" stroke-width="1" stroke-dasharray="3,3" opacity="0.6"/>`;
+  svg += `<text x="${lastX + 6}" y="${annotY}" font-family="Noto Sans Bengali, sans-serif" font-size="10" fill="var(--accent-red)" font-weight="600">২১.৮ পয়েন্ট ব্যবধান</text>`;
+
+  svg += `</svg>`;
+  container.innerHTML = svg;
+}
+
+// WAFFLE CHART
+function buildWaffle() {
+  const grid = document.getElementById('waffleChart');
+  const seats = [];
+  const colors = [
+    { count: 185, color: 'var(--bnp-color)' },
+    { count: 80, color: 'var(--jamaat-color)' },
+    { count: 10, color: 'var(--jp-color)' },
+    { count: 5, color: 'var(--iab-color)' },
+    { count: 20, color: 'var(--other-color)' },
+  ];
+  colors.forEach(c => { for (let i = 0; i < c.count; i++) seats.push(c.color); });
+  seats.forEach(color => {
+    const cell = document.createElement('div');
+    cell.className = 'waffle-cell';
+    cell.style.background = color;
+    grid.appendChild(cell);
+  });
+}
+
+// INIT
+drawPollTracker();
+buildWaffle();
+window.addEventListener('resize', drawPollTracker);
+</script>
+</body>
+</html>
